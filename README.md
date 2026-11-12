@@ -1,0 +1,1 @@
+Gnome extension to show enabled power profile in the status bar.

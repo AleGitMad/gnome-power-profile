@@ -1,0 +1,9 @@
+{
+  "description": "Add current power profile as system indicator.",
+  "name": "Power profile indicator",
+  "shell-version": [
+    "46"
+  ],
+  "uuid": "power-profile@ale-git-mad",
+  "version": 1
+}
